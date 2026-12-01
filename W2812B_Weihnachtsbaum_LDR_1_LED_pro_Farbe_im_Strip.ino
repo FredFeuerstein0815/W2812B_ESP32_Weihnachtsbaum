@@ -7,9 +7,7 @@
 #define LDR_SAMPLES      5
 #define LDR_INTERVALL_MS 60000    // 60000 ms = Einmal pro Minute Helligkeit prüfen
 #define HELLIGKEIT_LEDS  128      // 1 = fast aus, 255 = maximale Helligkeit
-
 #define NEO_GRB_KHZ800   (NEO_GRB + NEO_KHZ800)
-
 #define DAUER_WEISS      1        // Verzögerung in ms, 1 = schnellste LED
 #define DAUER_VIOLETT    26
 #define DAUER_BLAU       41
@@ -18,7 +16,6 @@
 #define DAUER_GELB       86
 #define DAUER_ORANGE     101
 #define DAUER_ROT        116
-
 #define ANIM_TICK_MS   1          // Grundtakt des Animations-Tasks
 #define LED_SHOW_MS    10         // maximale Aktualisierungsrate der LEDs
 
